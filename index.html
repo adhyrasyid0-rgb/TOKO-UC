@@ -53,31 +53,28 @@ button{width:100%;padding:15px;background:#25D366;border:none;border-radius:13px
 
 <div class="card"><h3>3. Pilih Pembayaran</h3>
 <div class="pay" onclick="pilihPay(this,'DANA')"><b>💙 DANA</b><span>Otomatis 24 Jam</span></div>
-<div class="pay" onclick="pilihPay(this,'GoPay')"><b>💚 GoPay</b><span>Otomatis 24 Jam</span></div>
-<div class="pay" onclick="pilihPay(this,'OVO')"><b>💜 OVO</b><span>Otomatis 24 Jam</span></div>
-<div class="pay" onclick="pilihPay(this,'QRIS')"><b>📷 QRIS</b><span>All E-Wallet</span></div>
-<div class="pay" onclick="pilihPay(this,'Pulsa')"><b>📱 Pulsa Telkomsel / XL</b><span>Admin +2k</span></div>
+<div class="pay" onclick="pilihPay(this,'QRIS')"><b>📷 QRIS</b><span> E-Wallet</span></div>
 </div>
 <div class="card" style="text-align:center">
 <h3>💙 Bayar Langsung Via DANA</h3>
 <img src="dana.jpg" style="width:220px;border-radius:14px;border:2px solid #fff;margin:10px 0">
-<p style="font-size:13px">Scan QR di atas pake DANA<br>Atas Nama: <b>BAD BOY / Adhy</b><br>Nomor: <b>0831-3565-8443</b></p>
+<p style="font-size:13px">Scan QR di atas pake DANA<br>Atas Nama: <b>BAD BOY </b><br>Nomor: <b>0831-3565-8443</b></p>
 <p style="font-size:11px;opacity:.6;margin-top:6px">Abis bayar, screenshot bukti & kirim ke WA admin ya!</p>
 </div>
 <button onclick="order()">ORDER VIA WHATSAPP →</button>
 <p style="text-align:center;font-size:11px;opacity:.6;margin-top:8px">Klik order, langsung chat admin & dikirim bukti pembayaran</p>
 
 <div class="card"><h3>⭐ Testimoni Pembeli</h3>
-<div class="testi"><b>⭐⭐⭐⭐⭐ Rizky - Banjarmasin</b><p>"Gila cepet banget, baru bayar 2 menit langsung masuk UC nya. Recommended!"</p></div>
+<div class="testi"><b>⭐⭐⭐⭐⭐ Rizky - surabaya</b><p>"Gila cepet banget, baru bayar 2 menit langsung masuk UC nya. Recommended!"</p></div>
 <div class="testi"><b>⭐⭐⭐⭐⭐ Sari - Banjarbaru</b><p>"Udah langganan 5x di sini, adminnya ramah banget, fast respon."</p></div>
-<div class="testi"><b>⭐⭐⭐⭐⭐ Andi - Martapura</b><p>"Harga paling murah se-Kalsel, asli. Yg lain mahal-mahal."</p></div>
+<div class="testi"><b>⭐⭐⭐⭐⭐ Andi - medan</b><p>"Harga paling murah se-Kalsel, asli. Yg lain mahal-mahal."</p></div>
 </div>
 
 <div class="card"><h3>❓ Sering Ditanya</h3>
 <div class="faq"><b>Q: Berapa lama prosesnya?</b><br>A: 1-5 menit setelah pembayaran, max 15 menit kalau antri.<br><br><b>Q: Aman gak?</b><br>A: 100% aman & legal, top up via ID resmi, bukan login akun.<br><br><b>Q: Kalau ID salah gimana?</b><br>A: Chat admin secepatnya sebelum diproses, nanti kita bantu.</div>
 </div>
 
-<div class="footer">TOKO UC - Adhy Rasyid<br>WA: 0831-3565-8443 | Banjarmasin, Kalimantan Selatan<br>© 2026 TOKO UC - All Rights Reserved</div>
+<div class="footer">TOKO UC - Adhy <br>WA: 0831-3565-8443 | jakarta<br>© 2020 TOKO UC - All Rights Reserved</div>
 </div>
 
 <a class="wa-float" href="https://wa.me/6283135658443?text=Halo%20min,%20mau%20tanya%20top%20up%20UC" target="_blank">💬</a>
@@ -104,7 +101,7 @@ function pilihPay(el,nama){document.querySelectorAll('.pay').forEach(e=>e.classL
 function order(){
   const id=document.getElementById('pubgId').value;
   const nick=document.getElementById('nick').value;
-  if(!id) return alert("Isi dulu ID PUBG kamu ya yank!");
+  if(!id) return alert("Isi dulu ID PUBG kamu ya!");
   if(!selUC) return alert("Pilih dulu UC nya!");
   if(!selPay) return alert("Pilih dulu pembayarannya!");
   let pesan=`Halo TOKO UC, saya mau order:%0A%0A🎮 ID PUBG: ${id}%0A👤 Nick: ${nick||'-'}%0A🪙 Produk: ${selUC.name}%0A💳 Bayar via: ${selPay}%0A💰 Total: Rp ${selUC.price.toLocaleString('id-ID')}%0A%0AMohon info cara bayarnya, terima kasih!`;
