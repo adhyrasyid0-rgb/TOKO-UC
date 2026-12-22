@@ -3,67 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pasar Gaming - Top Up PUBG Murah</title>
+<title>Pasar Gaming - Top Up PUBG Murah & Cepat</title>
 <style>
-body{margin:0;font-family:Arial;background:#0f0f0f;color:white;text-align:center}
-.header{padding:30px 20px;background:linear-gradient(135deg,#ff8c00,#ff2d00)}
-.header h1{margin:0;font-size:32px}
-.header p{opacity:.9}
-.badge{background:#ffe600;color:black;padding:5px 12px;border-radius:20px;font-weight:bold;font-size:13px}
-.card{background:#1c1c1c;margin:15px;border-radius:15px;padding:20px;text-align:left}
-.card h3{margin:0}
-.price{font-size:22px;color:#ffe600;font-weight:bold;margin:8px 0}
-.btn{display:block;background:#25D366;color:white;text-align:center;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
-.btn2{display:block;background:#ff8c00;color:white;text-align:center;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
-.footer{padding:20px;font-size:12px;opacity:.6}
-.hot{border:2px solid #ffe600}
+*{box-sizing:border-box} body{margin:0;font-family:'Segoe UI',Arial;background:#0a0a0a;color:white}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85)),url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800');background-size:cover;background-position:center;padding:45px 20px 30px;text-align:center}
+.hero h1{font-size:38px;margin:5px 0;color:#ffe600;text-shadow:2px 2px 0 #ff2d00}
+.hero p{margin:5px 0;opacity:.95}
+.badge{display:inline-block;background:#ffe600;color:black;padding:6px 14px;border-radius:20px;font-weight:800;font-size:13px}
+.stats{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.stat{background:rgba(255,255,255,.15);backdrop-filter:blur(5px);padding:10px 14px;border-radius:12px;font-size:13px}
+.stat b{display:block;font-size:18px;color:#ffe600}
+.search{margin:15px;padding:0 15px}
+.search input{width:100%;padding:14px;border-radius:12px;border:1px solid #333;background:#1c1c1c;color:white;font-size:15px;outline:none}
+.section{padding:5px 15px 10px}
+.section h2{font-size:18px;margin:15px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#1c1c1c;border-radius:16px;padding:16px;position:relative;border:1px solid #2a2a2a}
+.card.hot{border:2px solid #ffe600}
+.card .tag{position:absolute;top:-9px;right:10px;background:#ff2d00;font-size:11px;padding:3px 8px;border-radius:10px;font-weight:bold}
+.card h3{margin:0;font-size:15px}
+.card p{font-size:12px;color:#aaa;margin:5px 0}
+.price{font-size:19px;color:#ffe600;font-weight:800;margin:8px 0}
+.old{font-size:12px;color:#888;text-decoration:line-through}
+.btn{display:block;background:linear-gradient(135deg,#ff8c00,#ff2d00);color:white;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-weight:800;font-size:14px}
+.btn-wa{display:block;background:#25D366;color:white;text-align:center;padding:15px;border-radius:12px;text-decoration:none;font-weight:800;margin:15px}
+.steps{background:#141414;margin:15px;border-radius:16px;padding:18px}
+.steps div{margin:10px 0;font-size:14px}
+.testi{background:#1c1c1c;margin:15px;border-radius:16px;padding:16px}
+.testi p{font-size:13px;color:#ddd;margin:5px 0}
+.stars{color:#ffe600}
+.footer{padding:20px;text-align:center;font-size:12px;color:#888}
 </style>
 </head>
 <body>
-<div class="header">
-<span class="badge">🔥 PALING MURAH - PROSES OTOMATIS</span>
+
+<div class="hero">
+<span class="badge">🔥 TOKO UC NO.1 BANJARMASIN</span>
 <h1>PASAR GAMING</h1>
-<p>Top Up PUBG Mobile | Bayar QRIS / DANA | Masuk Detik-an</p>
+<p>Top Up PUBG Mobile • Proses Otomatis • Masuk Detik-an</p>
+<div class="stats">
+<div class="stat"><b>24 Jam</b>Online Terus</div>
+<div class="stat"><b>100+</b>Pembeli Puas</div>
+<div class="stat"><b>Detik</b>Proses Masuk</div>
+</div>
 </div>
 
-<div class="card hot">
-<h3>🔥 60 UC - PALING LARIS</h3>
-<p>Buat beli Royal Pass harian / Spin 1x</p>
-<div class="price">Rp 17.000 <s style="font-size:14px;color:#aaa">Rp 18.000</s></div>
-<a class="btn2" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI SEKARANG - OTOMATIS</a>
+<div class="search">
+<input type="text" id="cari" placeholder="🔍 Cari UC... contoh: 60, 325, 660" onkeyup="filter()">
 </div>
 
-<div class="card">
-<h3>120 UC</h3>
-<div class="price">Rp 36.000</div>
-<a class="btn2" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI SEKARANG</a>
+<div class="section">
+<h2>🎮 PUBG MOBILE - UC</h2>
+<div class="grid" id="list">
+<div class="card hot"><span class="tag">PALING LARIS</span><h3>60 UC</h3><p>Spin 1x / Harian</p><div class="price">Rp 17.000</div><div class="old">Rp 18.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>120 UC</h3><p>Spin 2x</p><div class="price">Rp 36.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>325 UC</h3><p>Hemat 10%</p><div class="price">Rp 87.500</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>385 UC</h3><p>Paket Hemat</p><div class="price">Rp 105.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>660 UC</h3><p>Royal Pass</p><div class="price">Rp 172.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>720 UC</h3><p>Royal Pass + Spin</p><div class="price">Rp 189.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>985 UC</h3><p>Elite Pass</p><div class="price">Rp 256.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>1320 UC</h3><p>Bundle Skin</p><div class="price">Rp 348.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>1800 UC</h3><p>Lucky Spin 10x</p><div class="price">Rp 440.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>2460 UC</h3><p>Sultan Pack</p><div class="price">Rp 610.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>3850 UC</h3><p>Sultan Pro</p><div class="price">Rp 845.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+<div class="card"><h3>8100 UC</h3><p>WHALE 🐳</p><div class="price">Rp 1.720.000</div><a class="btn" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI</a></div>
+</div>
 </div>
 
-<div class="card">
-<h3>325 UC</h3>
-<div class="price">Rp 87.500</div>
-<a class="btn2" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI SEKARANG</a>
+<div class="steps">
+<h2 style="margin:0">📦 Cara Order - 30 Detik Beres!</h2>
+<div>1️⃣ Pilih UC yang mau dibeli, klik BELI</div>
+<div>2️⃣ Masukin ID PUBG kamu (jangan salah!)</div>
+<div>3️⃣ Bayar QRIS / DANA, UC langsung masuk otomatis!</div>
 </div>
 
-<div class="card">
-<h3>385 UC</h3>
-<div class="price">Rp 105.000</div>
-<a class="btn2" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI SEKARANG</a>
+<div class="testi">
+<h2 style="margin:0">⭐ Kata Mereka</h2>
+<p><span class="stars">★★★★★</span><br>"Baru bayar, 10 detik langsung masuk! Gila cepet banget" - <b>Rizky, Banjarmasin</b></p>
+<p><span class="stars">★★★★★</span><br>"Adminnya fast respon, salah ID dibantuin sampe beres" - <b>Andi, Banjarbaru</b></p>
+<p><span class="stars">★★★★★</span><br>"Langganan disini terus, lebih murah dari yang lain" - <b>Putri, Martapura</b></p>
 </div>
 
-<div class="card">
-<h3>660 UC</h3>
-<div class="price">Rp 172.000</div>
-<a class="btn2" href="https://pasar-gaming.fireflazz.com" target="_blank">BELI SEKARANG</a>
-</div>
+<a class="btn-wa" href="https://wa.me/6283135658443?text=Halo%20min,%20mau%20beli%20UC%20PUBG" target="_blank">💬 CHAT WA ADMIN - 0831-3565-8443</a>
 
-<div class="card" style="text-align:center">
-<h3>Bingung? Chat Aku Langsung</h3>
-<p>Kalau mau tanya ID atau bayar manual, chat WA aja, aku bales cepet!</p>
-<a class="btn" href="https://wa.me/6283135658443?text=Halo%20min,%20mau%20beli%20UC%20PUBG" target="_blank">CHAT WA ADMIN</a>
-<p style="font-size:12px">Admin: 0831-3565-8443 | Banjarmasin, Kalsel</p>
-</div>
+<div class="footer">© 2026 Pasar Gaming - Banjarmasin, Kalsel<br>Proses Otomatis 24 Jam | Aman & Terpercaya<br><br>Bayar: QRIS • DANA • OVO • Transfer Bank</div>
 
-<div class="footer">© 2026 Pasar Gaming - Banjarmasin, Kalsel<br>Proses Otomatis 24 Jam | Aman & Terpercaya</div>
+<script>
+function filter(){
+let v=document.getElementById('cari').value.toLowerCase();
+let cards=document.querySelectorAll('.card');
+cards.forEach(c=>{ c.style.display = c.innerText.toLowerCase().includes(v) ? 'block' : 'none' });
+}
+</script>
 </body>
 </html>
